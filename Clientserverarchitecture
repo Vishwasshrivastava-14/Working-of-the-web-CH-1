@@ -1,0 +1,45 @@
+# Client-Server Architecture
+
+The client-server model is the basic architecture on which the web operates. A **client** requests a resource or service, and a **server** stores resources and responds to those requests.
+
+## Architecture Diagram
+
+```mermaid
+sequenceDiagram
+    participant C as Client (Browser)
+    participant S as Server (Nginx / Apache)
+    C->>S: 1. HTTP Request (GET https://example.com)
+    S->>S: 2. Process request (fetch data / run backend code)
+    S-->>C: 3. HTTP Response (HTML, CSS, JS, images)
+    C->>C: 4. Render the web page
+```
+
+Plain-text version:
+
+```
++--------------------+    HTTP Request     +--------------------+
+|  Client / Browser  | ------------------> |       Server       |
+|  (Chrome, Firefox) | <------------------ |  (Nginx / Apache)  |
++--------------------+    HTTP Response    +--------------------+
+```
+
+## Components
+
+| Component | Role | Example |
+|-----------|------|---------|
+| **Client** | Any device or program that requests a resource or service | A web browser on a laptop or phone |
+| **Server** | A computer (or program) that stores resources and responds to clients | A machine running Nginx or Apache hosting a website |
+
+## How It Works
+
+1. The user types a URL (e.g., `https://example.com`) in the browser and presses Enter.
+2. The browser (client) sends an HTTP request to the server hosting that site.
+3. The server processes the request. It may fetch data from a database or run backend code.
+4. The server sends back an HTTP response, usually containing HTML, CSS, JS, and images.
+5. The browser receives the response and renders the page on screen.
+
+## Key Points
+
+- A single server can handle requests from many clients at the same time.
+- Communication is request-response: the client always initiates, and the server responds.
+- Client and server can be on the same machine during development (`localhost`) or on different machines across the world.
