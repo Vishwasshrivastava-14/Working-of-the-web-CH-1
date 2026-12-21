@@ -1,46 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Server Architecture</title>
+</head>
+<body>
+    <h1>Client Server Architecture</h1>
+    <p>Every time you're browsing your favorite website, streaming a show, or sending an email, you’re interacting with a system designed around the client-server model.This model is the backbone of modern computing. It defines how our devices (clients) talk to powerful machines (servers) across the internet to fetch data, deliver services, and keep everything running smoothly, often in just milliseconds.</p>
 
-# Client-Server Architecture
+    <img title="heading"  src="https://substackcdn.com/image/fetch/$s_!F636!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa29b682c-cff6-4ed3-a085-4347eb020b06_1906x1150.png" alt="CSA" width="600px" height="300px">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique aperiam mollitia voluptatibus rerum reprehenderit vel nihil provident dignissimos ipsum quo! Magnam ratione deserunt, ut incidunt dolore modi at cumque aperiam esse nihil delectus ea placeat earum odit saepe quo officia, natus, facere nulla repellendus eaque necessitatibus quia. Molestias beatae nemo cum consequuntur ducimus voluptate velit, dolor totam facilis odio eligendi nihil ex, officiis nesciunt delectus voluptatibus vel sequi voluptatem illo? Reiciendis doloremque provident quod, est accusamus cumque hic sapiente illo accusantium quas dignissimos. Eos eius accusamus et optio neque sapiente, pariatur enim sit? Impedit, soluta voluptates sit distinctio sapiente corporis?</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNbRZXcAMYR8LRx-3hMcFhNPLuHrkjEQ2qacBG16_dVw&s=10" alt="">
+    <video src=""></video>
+    <br/>
+    <a href="mailto:ashutoshbanerjee939@gmail.com">E-mail</a>
+    <br/>
+    <a href="tel:+91 0000000000">for call</a>
 
-The client-server model is the basic architecture on which the web operates. A **client** requests a resource or service, and a **server** stores resources and responds to those requests.
 
-## Architecture Diagram
 
-```mermaid
-sequenceDiagram
-    participant C as Client (Browser)
-    participant S as Server (Nginx / Apache)
-    C->>S: 1. HTTP Request (GET https://example.com)
-    S->>S: 2. Process request (fetch data / run backend code)
-    S-->>C: 3. HTTP Response (HTML, CSS, JS, images)
-    C->>C: 4. Render the web page
-```
-
-Plain-text version:
-
-```
-+--------------------+    HTTP Request     +--------------------+
-|  Client / Browser  | ------------------> |       Server       |
-|  (Chrome, Firefox) | <------------------ |  (Nginx / Apache)  |
-+--------------------+    HTTP Response    +--------------------+
-```
-
-## Components
-
-| Component | Role | Example |
-|-----------|------|---------|
-| **Client** | Any device or program that requests a resource or service | A web browser on a laptop or phone |
-| **Server** | A computer (or program) that stores resources and responds to clients | A machine running Nginx or Apache hosting a website |
-
-## How It Works
-
-1. The user types a URL (e.g., `https://example.com`) in the browser and presses Enter.
-2. The browser (client) sends an HTTP request to the server hosting that site.
-3. The server processes the request. It may fetch data from a database or run backend code.
-4. The server sends back an HTTP response, usually containing HTML, CSS, JS, and images.
-5. The browser receives the response and renders the page on screen.
-
-## Key Points
-
-- A single server can handle requests from many clients at the same time.
-- Communication is request-response: the client always initiates, and the server responds.
-- Client and server can be on the same machine during development (`localhost`) or on different machines across the world.
+</body>
+</html>
